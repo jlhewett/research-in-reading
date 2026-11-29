@@ -169,6 +169,14 @@ h3 { font-size: 1.6rem; }
 
 .card p:last-child { margin-bottom: 0; }
 
+.guide-formats {
+  display: block;
+  width: min(100%, 27rem);
+  height: auto;
+  margin-inline: auto;
+  border-radius: 0.5rem;
+}
+
 .grade-model {
   padding: 0.85rem 1rem;
   border-radius: 0.5rem;
