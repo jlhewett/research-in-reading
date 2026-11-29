@@ -102,6 +102,15 @@ h3 { font-size: 1.6rem; }
   font-size: 1.125rem;
 }
 
+.hero-credit {
+  width: fit-content;
+  margin: 0 0 1.25rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 .button {
   display: inline-block;
   padding: 0.65rem 1rem;
