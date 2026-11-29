@@ -1,0 +1,25 @@
+body {
+  box-sizing: border-box;
+  display: grid;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  padding: 1.5rem;
+  place-items: center;
+  background: #fff8e8;
+  color: #29241c;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 8vw, 4rem);
+  line-height: 1.1;
+}
+
+p {
+  margin: 0;
+  font-size: 1.125rem;
+}
