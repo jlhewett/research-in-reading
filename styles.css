@@ -113,14 +113,20 @@ h3 { font-size: 1.6rem; }
 .button:hover { text-decoration: underline; }
 
 .teaching-note {
-  padding: 1.5rem;
-  border-radius: 0.3rem 1.5rem 0.3rem 1.5rem;
-  background: var(--accent);
+  border-inline-start: 2px solid #70866f;
+  padding: 0.25rem 0 0.25rem clamp(1rem, 2.5vw, 1.5rem);
+}
+
+.teaching-note .eyebrow {
+  color: var(--muted);
+  letter-spacing: 0.08em;
 }
 
 .teaching-note p:last-child {
   margin: 0;
-  font: 1.65rem/1.2 Georgia, serif;
+  max-width: 26ch;
+  font: clamp(1.2rem, 2.2vw, 1.55rem)/1.4 Georgia, serif;
+  text-wrap: pretty;
 }
 
 .module-section {
