@@ -95,6 +95,8 @@ h1 {
 h2 { font-size: clamp(2rem, 4vw, 3.25rem); }
 h3 { font-size: 1.6rem; }
 
+.reading-group-title { font-size: 1.25rem; }
+
 .intro {
   max-width: 38ch;
   font-size: 1.125rem;
