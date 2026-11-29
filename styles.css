@@ -61,7 +61,18 @@ nav {
 
 nav a, .course { text-underline-offset: 0.25em; }
 
-.course { font-weight: 750; }
+.course {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 750;
+}
+
+.course-wave {
+  flex: none;
+  width: 2.75rem;
+  height: auto;
+}
 
 .hero {
   display: grid;
