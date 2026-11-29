@@ -112,6 +112,18 @@ h3 { font-size: 1.6rem; }
 
 .button:hover { text-decoration: underline; }
 
+.hero-aside {
+  display: grid;
+  justify-items: start;
+  gap: 1.25rem;
+}
+
+.hero-art {
+  display: block;
+  width: min(100%, 20rem);
+  height: auto;
+}
+
 .teaching-note {
   border-inline-start: 2px solid #70866f;
   padding: 0.25rem 0 0.25rem clamp(1rem, 2.5vw, 1.5rem);
@@ -156,6 +168,41 @@ h3 { font-size: 1.6rem; }
 }
 
 .card p:last-child { margin-bottom: 0; }
+
+.hqim-link { margin-top: 0.25rem; }
+
+.hqim-grades {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+  gap: 0.65rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.hqim-grades div {
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.4rem;
+  background: var(--sage);
+}
+
+.hqim-grades dt {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.hqim-grades dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.hqim-organizer { margin: 0; }
+
+.hqim-organizer img {
+  display: block;
+  width: min(100%, 23rem);
+  height: auto;
+  margin-top: 0.65rem;
+  border: 1px solid var(--line);
+}
 
 .resource-status {
   padding: 0.65rem 0.85rem;
